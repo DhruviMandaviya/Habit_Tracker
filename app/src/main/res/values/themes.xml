@@ -1,0 +1,11 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!--<resources>-->
+<!--    <style name="Theme.taskApp" parent="android:Theme.Material.Light.NoActionBar" />-->
+<!--</resources>-->
+
+<resources>
+    <style name="Theme.taskApp" parent="android:Theme.Material.Light.NoActionBar">
+        <!-- Let Compose handle all colors -->
+        <item name="android:windowBackground">@android:color/transparent</item>
+    </style>
+</resources>
